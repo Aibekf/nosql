@@ -35,4 +35,4 @@ MongoDB data modeling deliverables for Advanced Databases.
 - `trainers` — Trainer profiles and specialties
 - `plans` — Extended reference to `trainer` and embedded `exercises` array
 - `workouts` — Extended reference to `trainer`, `planId`, and `participantIds` references
-- `daily_activity` — Daily bucket pattern with computed `summary` and `entries` array
+- `daily_activity` — Daily bucket pattern with computed `summary` and `entries` array   
