@@ -2,7 +2,9 @@
 
 MongoDB data modeling deliverables for Advanced Databases.
 
-**Author:** Zhenisbekuly Aibek, SE2522
+**Authors:**
+- Zhenisbekuly Aibek, SE2522
+- Makhanbetali Yerassyl, SE2522
 
 ## Repository Structure
 
