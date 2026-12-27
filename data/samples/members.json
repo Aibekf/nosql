@@ -1,0 +1,17 @@
+{
+  "_id": "676d1a2b3c4d5e6f7a8b9c01",
+  "schema_version": 1,
+  "fullName": "Aibek Zhenisbekuly",
+  "email": "aibek.z@example.com",
+  "phone": "+7-701-555-0142",
+  "membership": {
+    "tier": "premium",
+    "status": "active",
+    "startDate": "2026-11-01T00:00:00Z",
+    "endDate": "2027-05-01T00:00:00Z"
+  },
+  "enrolledPlanIds": [
+    "676d1a2b3c4d5e6f7a8b9c21"
+  ],
+  "createdAt": "2026-11-01T09:15:00Z"
+}

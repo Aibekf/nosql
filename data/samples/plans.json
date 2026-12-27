@@ -1,0 +1,25 @@
+{
+  "_id": "676d1a2b3c4d5e6f7a8b9c21",
+  "schema_version": 1,
+  "title": "Upper/Lower Strength Split",
+  "level": "intermediate",
+  "durationWeeks": 8,
+  "trainer": {
+    "_id": "676d1a2b3c4d5e6f7a8b9c11",
+    "fullName": "Timur Kassymov"
+  },
+  "exercises": [
+    {
+      "name": "Barbell Bench Press",
+      "sets": 4,
+      "reps": "6-8",
+      "restSec": 120
+    },
+    {
+      "name": "Romanian Deadlift",
+      "sets": 3,
+      "reps": "8-10",
+      "restSec": 90
+    }
+  ]
+}

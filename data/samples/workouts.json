@@ -1,0 +1,17 @@
+{
+  "_id": "676d1a2b3c4d5e6f7a8b9c31",
+  "schema_version": 1,
+  "title": "Evening Functional Circuit",
+  "trainer": {
+    "_id": "676d1a2b3c4d5e6f7a8b9c11",
+    "fullName": "Timur Kassymov"
+  },
+  "planId": "676d1a2b3c4d5e6f7a8b9c21",
+  "scheduledAt": "2026-12-28T18:30:00Z",
+  "capacity": 15,
+  "spotsLeft": 4,
+  "status": "scheduled",
+  "participantIds": [
+    "676d1a2b3c4d5e6f7a8b9c01"
+  ]
+}

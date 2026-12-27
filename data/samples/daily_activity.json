@@ -1,0 +1,23 @@
+{
+  "_id": "676d1a2b3c4d5e6f7a8b9c41",
+  "schema_version": 1,
+  "memberId": "676d1a2b3c4d5e6f7a8b9c01",
+  "bucketDate": "2026-12-27T00:00:00Z",
+  "summary": {
+    "totalSteps": 9420,
+    "totalCalories": 485,
+    "activeMinutes": 64
+  },
+  "entries": [
+    {
+      "t": "2026-12-27T08:15:00Z",
+      "steps": 3100,
+      "calories": 150
+    },
+    {
+      "t": "2026-12-27T13:30:00Z",
+      "steps": 6320,
+      "calories": 335
+    }
+  ]
+}
